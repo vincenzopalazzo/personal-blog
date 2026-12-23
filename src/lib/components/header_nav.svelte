@@ -47,7 +47,7 @@
     on:click={() => window.scrollTo(0, 0)}>
     {title}
   </button>
-  <ul class='swap-off menu menu-horizontal p-0' class:hidden={scrollY > 64 && title}>
+  <ul class='swap-off menu menu-horizontal flex-nowrap p-0' class:hidden={scrollY > 64 && title}>
     {#each nav as { children, link, text }}
       {#if link && !children}
         <li>
