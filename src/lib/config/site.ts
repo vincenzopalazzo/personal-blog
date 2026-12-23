@@ -1,10 +1,13 @@
 import type { SiteConfig } from '$lib/types/site'
 
+const normalizeDomain = (value: string): string =>
+  value.trim().replace(/^https?:\/\//i, '').replace(/\/+$/, '')
+
 export const site: SiteConfig = {
   protocol: 'https://',
-  domain: import.meta.env.URARA_SITE_DOMAIN ?? 'https://blog-vincenzopalazzo.netlify.app',
+  domain: normalizeDomain(import.meta.env.URARA_SITE_DOMAIN ?? 'blog.hedwig.sh'),
   title: 'Hedwig Blog',
-  subtitle: 'An opinioneted blog with experiment description heavily powered by open source',
+  subtitle: 'An opinionated blog with experiment description heavily powered by open source',
   lang: 'en-US',
   description: 'Powered by SvelteKit/Urara',
   author: {
