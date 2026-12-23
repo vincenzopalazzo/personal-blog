@@ -6,10 +6,10 @@ const normalizeDomain = (value: string): string =>
 export const site: SiteConfig = {
   protocol: 'https://',
   domain: normalizeDomain(import.meta.env.URARA_SITE_DOMAIN ?? 'blog.hedwig.sh'),
-  title: 'Hedwig Blog',
+  title: 'Vincenzo Palazzo',
   subtitle: 'An opinionated blog with experiment description heavily powered by open source',
   lang: 'en-US',
-  description: 'Powered by SvelteKit/Urara',
+  description: 'Bitcoin, Lightning Network, Rust, AI and open-source engineering notes by Vincenzo Palazzo.',
   author: {
     name: 'Vincenzo Palazzo',
     avatar: 'https://avatars.githubusercontent.com/u/17150045?v=4',

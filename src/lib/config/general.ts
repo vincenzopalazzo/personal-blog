@@ -70,7 +70,7 @@ export const theme: ThemeConfig = [
     text: '🐣 Fantasy'
   },
   {
-    name: 'wirefream',
+    name: 'wireframe',
     text: '📱 Wireframe'
   },
   {
@@ -124,15 +124,27 @@ export const head: HeadConfig = {}
 export const header: HeaderConfig = {
   nav: [
     {
-      text: 'Async Rust',
-      link: '/async-rust'
+      text: 'Bitcoin & LN',
+      link: '/bitcoin-ln'
     },
     {
-      text: 'Linux Kernel',
-      link: '/linux-kernel'
+      text: 'AI',
+      link: '/ai'
     },
     {
-      text: 'About me',
+      text: 'Rust',
+      link: '/rust'
+    },
+    {
+      text: 'Projects',
+      link: '/projects'
+    },
+    {
+      text: 'Health',
+      link: '/health'
+    },
+    {
+      text: 'About',
       link: '/about'
     }
   ]

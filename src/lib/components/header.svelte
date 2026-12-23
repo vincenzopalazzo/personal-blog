@@ -60,13 +60,13 @@
   id='header'>
   {#if !search}
     <div class='navbar' in:fly={{ delay: 300, duration: 300, x: -50 }} out:fly={{ duration: 300, x: -50 }}>
-      <div class='navbar-start'>
+      <div class='navbar-start !w-auto min-w-0 flex-1'>
         {#if headerConfig.nav}
           <Nav nav={headerConfig.nav} {path} {pin} {scrollY} {title} />
         {/if}
         <a class='btn btn-ghost normal-case text-lg' href='/'>{site.title}</a>
       </div>
-      <div class='navbar-end'>
+      <div class='navbar-end !w-auto shrink-0'>
         {#if headerConfig.search}
           <button aria-label='search' class='btn btn-square btn-ghost' on:click={() => (search = !search)} tabindex='0'>
             <span class='i-heroicons-outline-search' />
