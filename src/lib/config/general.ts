@@ -139,6 +139,7 @@ export const header: HeaderConfig = {
 }
 
 export const footer: FooterConfig = {
+  since: '2022',
   nav: [
     {
       text: 'Feed',

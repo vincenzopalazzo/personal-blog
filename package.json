@@ -1,12 +1,12 @@
 {
-  "name": "urara",
+  "name": "personal-blog",
   "type": "module",
   "version": "1.0.0",
   "license": "WTFPL",
-  "repository": "importantimport/urara",
-  "homepage": "https://github.com/importantimport/urara",
-  "bugs": "https://github.com/importantimport/urara/issues",
-  "author": "藍+85CD",
+  "repository": "vincenzopalazzo/personal-blog",
+  "homepage": "https://blog.hedwig.sh",
+  "bugs": "https://github.com/vincenzopalazzo/personal-blog/issues",
+  "author": "Vincenzo Palazzo",
   "packageManager": "pnpm@9.10.0",
   "scripts": {
     "build": "run-s tsc urara:build kit:build clean",
