@@ -60,7 +60,7 @@ La mafia classica prende i soldi con la forza. Questa li prende con il consenso 
 - **Nessuno vede il prezzo prima.** In tiers payant, chi consuma non paga e chi paga non consuma. Il prezzo è un'astrazione che viaggia tra due istituzioni che si conoscono benissimo.
 - **Il paziente è un «caso», non un cliente.** «Razionale», «motivo del trattamento: malattia», «ruolo/località: medico · studio medico». La fattura non descrive cure, descrive un oggetto amministrativo.
 - **La quantità è la variabile di fatturazione.** Ogni minuto, ogni posa, ogni lato, ogni regione anatomica è un moltiplicatore. Il sistema premia il volume, non il risultato.
-- **La compliance è decorativa.** Release 5.0/PatCop, LAMal art. 42.3, codici tariffari, visto revisore, GLN, RCC: tutto il cerimoniale della legalità attorno a un atto che nessuno verifica nel merito. (Dal 1° gennaio 2026 TARDOC ha sostituito TARMED per le prestazioni ambulatoriali — la fattura è emessa il 31.12.2026, quindi nell'ultimo giorno utile del vecchio regime.)
+- **La compliance è decorativa.** LAMal art. 42 cpv. 3, codici tariffari, visto revisore, GLN, RCC: tutto il cerimoniale della legalità attorno a un atto che nessuno verifica nel merito. (La fattura riporta «Tariffa 007», il codice TARDOC: la prestazione è stata fatturata già nel regime in vigore dal 1° gennaio 2026, che ha sostituito TARMED.)
 - **L'opacità è il prodotto.** Quando il tuo premio sale del **+4,4% nel 2026** (media nazionale; in Ticino +7,1%, il cantone più caro — CHF 393.30 al mese di media svizzera), il dibattito pubblico parla di «costi della salute». Nessuno legge le fatture. Questa fattura è la prova che il costo è fatto di minuti, attesa e burocrazia — non di salute.
 
 E non è un caso isolato: la spesa sanitaria svizzera ha superato i **100 miliardi di franchi e il 12% del PIL** (KOF, 2025; nel 2000 era il 9,1%). Ogni anno la stessa liturgia: premi su, franchigie su, prestazioni a contagocce, fatture telescopiche.
@@ -80,4 +80,4 @@ E non è un caso isolato: la spesa sanitaria svizzera ha superato i **100 miliar
 
 ---
 
-**Fonti**: copia fattura TP 31.12.2026 (documento in possesso dell'autore, dati personali rimossi); UFSP, premi 2026 (+4,4% medio; Ticino +7,1%; premio medio CHF 393.30/mese); KOF/ETH Zurigo, proiezione spesa sanitaria 2025 >100 mld CHF (>12% PIL); LAMal, art. 42 cpv. 3; FMH/Tariffsuisse, entrata in vigore TARDOC il 01.01.2026 in sostituzione di TARMED.
+**Fonti**: copia fattura TP 31.12.2026 (documento in possesso dell'autore, dati personali rimossi); UFSP, premi 2026 (+4,4% medio; Ticino +7,1%; premio medio CHF 393.30/mese); KOF/ETH Zurigo, proiezione spesa sanitaria 2025 >100 mld CHF (>12% PIL); LAMal, art. 42 cpv. 3; OAMal art. 59; TARDOC in vigore dal 1.1.2026 (tariffa 007) in sostituzione di TARMED.
