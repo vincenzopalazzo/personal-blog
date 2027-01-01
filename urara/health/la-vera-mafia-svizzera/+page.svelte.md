@@ -3,6 +3,7 @@ title: 'La vera mafia svizzera'
 created: 2026-12-31
 published: 2026-12-31
 updated: 2027-01-01
+image: '/health/la-vera-mafia-svizzera/cover.jpg'
 tags:
   - 'Health'
 ---
